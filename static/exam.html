@@ -1,0 +1,45 @@
+<script>
+let sessionId = null;
+let answers = {};
+let timeRemaining = 0;
+let timerInterval = null;
+
+async function startExam() {
+    const res = await fetch("/start-exam", { method: "POST" });
+    const data = await res.json();
+
+    sessionId = data.session_id;
+    timeRemaining = data.duration;
+
+    startTimer();
+    renderQuestions(data.questions);
+}
+
+function startTimer() {
+    timerInterval = setInterval(() => {
+        timeRemaining--;
+        document.getElementById("timer").innerText =
+            "Time Left: " + timeRemaining + "s";
+
+        if (timeRemaining <= 0) {
+            clearInterval(timerInterval);
+            submitExam();
+        }
+    }, 1000);
+}
+
+async function logViolation() {
+    const res = await fetch("/log-violation", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ session_id: sessionId })
+    });
+
+    const data = await res.json();
+
+    if (data.auto_terminated) {
+        alert("Maximum violations reached. Exam terminated.");
+        submitExam();
+    }
+}
+</script>

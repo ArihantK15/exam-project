@@ -1,0 +1,134 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "JavaScript",
+      "difficulty": "easy",
+      "question": "What is a JavaScript closure?",
+      "options": {
+        "A": "A function bundled with its lexical environment",
+        "B": "A loop control structure",
+        "C": "A DOM manipulation method",
+        "D": "A type of API request"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "category": "JavaScript",
+      "difficulty": "medium",
+      "question": "What does the JavaScript event loop primarily handle?",
+      "options": {
+        "A": "Memory allocation",
+        "B": "Asynchronous callbacks",
+        "C": "HTML rendering",
+        "D": "CSS compilation"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "category": "JavaScript",
+      "difficulty": "easy",
+      "question": "Which keyword creates a block-scoped variable?",
+      "options": {
+        "A": "var",
+        "B": "let",
+        "C": "function",
+        "D": "constvar"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "category": "Backend",
+      "difficulty": "medium",
+      "question": "Which database is embedded and file-based?",
+      "options": {
+        "A": "PostgreSQL",
+        "B": "MySQL",
+        "C": "SQLite",
+        "D": "MongoDB"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "category": "Security",
+      "difficulty": "medium",
+      "question": "What is the purpose of hashing passwords?",
+      "options": {
+        "A": "To encrypt user sessions",
+        "B": "To safely store passwords without revealing original text",
+        "C": "To speed up login",
+        "D": "To compress user data"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "Which protocol is primarily used for web communication?",
+      "options": {
+        "A": "FTP",
+        "B": "SMTP",
+        "C": "HTTP",
+        "D": "SSH"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "category": "AI",
+      "difficulty": "hard",
+      "question": "Which model is commonly used for real-time object detection in browsers?",
+      "options": {
+        "A": "BERT",
+        "B": "COCO-SSD",
+        "C": "ResNet-152",
+        "D": "GPT"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "category": "Python",
+      "difficulty": "easy",
+      "question": "Which framework is commonly used to build lightweight APIs in Python?",
+      "options": {
+        "A": "Django REST Framework",
+        "B": "Flask",
+        "C": "TensorFlow",
+        "D": "NumPy"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "category": "Security",
+      "difficulty": "hard",
+      "question": "What is the main purpose of JWT (JSON Web Token)?",
+      "options": {
+        "A": "Database indexing",
+        "B": "User authentication and authorization",
+        "C": "Encrypting files",
+        "D": "Optimizing network speed"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "category": "System Design",
+      "difficulty": "medium",
+      "question": "What is the main benefit of using WebSockets?",
+      "options": {
+        "A": "One-time HTTP requests",
+        "B": "Persistent real-time communication",
+        "C": "File uploads",
+        "D": "Static content delivery"
+      },
+      "answer": "B"
+    }
+  ]
+}

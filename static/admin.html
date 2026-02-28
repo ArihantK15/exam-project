@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+
+<h2>Live Exam Dashboard</h2>
+<ul id="sessions"></ul>
+
+<script>
+const socket = io();
+const list = document.getElementById("sessions");
+
+socket.on("new_session", data => {
+    const li = document.createElement("li");
+    li.id = data.session_id;
+    li.innerText = data.session_id + " - Started";
+    list.appendChild(li);
+});
+
+socket.on("violation_update", data => {
+    const li = document.getElementById(data.session_id);
+    if (li) {
+        li.innerText = data.session_id + 
+            " - Violations: " + data.violations;
+    }
+});
+
+socket.on("submission_update", data => {
+    const li = document.getElementById(data.session_id);
+    if (li) {
+        li.innerText += " - Submitted";
+    }
+});
+</script>
+
+</body>
+</html>
